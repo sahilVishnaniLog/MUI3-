@@ -1,0 +1,7 @@
+.Button {
+  color: purple;
+}
+
+.Button:disabled {
+  color: white;
+}
